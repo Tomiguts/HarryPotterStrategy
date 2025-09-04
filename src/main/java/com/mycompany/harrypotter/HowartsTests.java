@@ -30,14 +30,15 @@ public class HowartsTests {
         switch (choice){
             case 1:
                 harry.display();
-                harry.setSpellsBehavior(new ExpectoPatronum());
+                //harry.setSpellsBehavior(new ExpectoPatronum());
                 harry.performSpells();
                 ron.display();
-                ron.setSpellsBehavior(new Expelliarmus());
+                //ron.setSpellsBehavior(new Expelliarmus());
                 ron.performSpells();
                 hermione.display();
-                hermione.setSpellsBehavior(new WingardiumLeviosa());
+                //hermione.setSpellsBehavior(new WingardiumLeviosa());
                 hermione.performSpells();
+                break;
             case 2:
                 harry.display();
                 harry.setSpellsBehavior(new Expelliarmus());
@@ -48,6 +49,7 @@ public class HowartsTests {
                 hermione.display();
                 hermione.setSpellsBehavior(new OculusReparo());
                 hermione.performSpells();
+                break;
         }
     }
 }
